@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prova sem Travar · Preparatório Goethe A1 · Lehrerin Fran</title>
+<meta name="description" content="Curso preparatório para a prova Goethe-Zertifikat A1 (Start Deutsch 1), do zero até o certificado, com a Lehrerin Fran.">
+<link rel="icon" href="assets/logo.png">
+<style>
+@font-face{font-family:'Shrikhand';src:url(assets/fonts/Shrikhand-Regular.ttf);font-display:swap}
+@font-face{font-family:'Caveat';src:url(assets/fonts/Caveat.ttf);font-weight:400 700;font-display:swap}
+@font-face{font-family:'Nunito Variable';src:url(assets/fonts/Nunito.ttf);font-weight:200 1000;font-display:swap}
+:root{--pur:#2D1B5A;--pur2:#3F2A80;--vio:#5B3AA8;--lime:#C8E86A;--lav:#F4F0FB;--red:#A8344A;--blue:#24607A;--mus:#C98F17;--ink:#241640;--soft:#4E4466;--paper:#FBFAF7}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Variable','Nunito',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.sh{font-family:'Shrikhand',Georgia,serif;font-weight:400;line-height:1.08}
+.cv{font-family:'Caveat',cursive;font-weight:700}
+.eb{font-weight:900;letter-spacing:.22em;text-transform:uppercase;font-size:.8rem;color:var(--vio)}
+h2.sh{font-size:clamp(2rem,4.6vw,3.2rem);margin:.3rem 0 .6rem}
+h2 .hl{color:var(--red)}
+.lead{font-size:1.15rem;color:var(--soft);max-width:680px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--lime);color:var(--ink);font-weight:900;font-size:1.1rem;padding:16px 30px;border-radius:999px;text-decoration:none;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--paper);border-color:var(--paper);box-shadow:none}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(45,27,90,.96);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+nav .brand{display:flex;align-items:center;gap:12px;color:var(--paper);text-decoration:none;font-weight:900}
+nav .brand img{height:46px;background:var(--paper);border-radius:10px;padding:3px 6px}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{color:#E6DDF7;text-decoration:none;font-weight:800;font-size:.95rem}
+nav ul a:hover{color:var(--lime)}
+nav .btn{padding:9px 20px;font-size:.95rem;box-shadow:3px 3px 0 #1b0f3a;border-width:2px}
+@media(max-width:860px){nav ul{display:none}}
+@media(max-width:560px){nav .brand span{display:none}nav .btn{font-size:.85rem;padding:8px 14px}.hero .cam{max-width:220px}.hero .cta{flex-direction:column}.hero .cta .btn{justify-content:center}section{padding:64px 0}}
+body{overflow-x:hidden}
+/* hero */
+.hero{background:var(--pur);color:var(--paper);position:relative;overflow:hidden;padding:72px 0 96px}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#4a3388 1.6px,transparent 1.8px);background-size:28px 28px;opacity:.6}
+.hero .blob{position:absolute;right:-160px;top:-120px;width:620px;height:620px;border-radius:50%;background:var(--pur2)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}
+.hero .eb{color:#CDB8F5}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);color:var(--lime);text-shadow:5px 5px 0 #1b0f3a;margin:.6rem 0 .4rem}
+.hero .sub{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--paper)}
+.hero p.t{color:#E6DDF7;font-size:1.15rem;margin:1rem 0 2rem;max-width:560px}
+.hero .cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero .cam{width:100%;max-width:440px;margin-left:auto;animation:float 5s ease-in-out infinite}
+.badge{position:absolute;right:6%;top:4%;width:118px;height:118px;border-radius:50%;background:var(--lime);border:5px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(12deg);box-shadow:5px 5px 0 #1b0f3a;color:var(--ink)}
+.badge b{font-family:'Shrikhand';font-weight:400;font-size:2.4rem;line-height:.9}.badge small{font-weight:900;font-size:.65rem;letter-spacing:.2em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:2rem}
+.chips span{background:#3A2670;border:2px solid #6E54B8;color:#E6DDF7;font-weight:800;font-size:.9rem;padding:7px 16px;border-radius:999px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .cam{max-width:300px;margin:0 auto}.badge{display:none}}
+/* cards */
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:#FFFEFB;border:3px solid var(--ink);border-radius:22px;padding:24px 24px 22px}
+.card h3{font-size:1.25rem;font-weight:900;font-style:italic;line-height:1.2}
+.card .tg{font-family:'Caveat';font-weight:700;font-size:1.45rem;color:var(--vio);line-height:1.1;margin:.1rem 0 .5rem}
+.card p{color:var(--soft)}
+.ic{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:14px;background:var(--lime);border:3px solid var(--ink)}
+.c-red{background:var(--red);border-color:var(--red);color:var(--paper)}.c-blue{background:var(--blue);border-color:var(--blue);color:var(--paper)}
+.c-vio{background:var(--vio);border-color:var(--vio);color:var(--paper)}.c-mus{background:var(--mus);border-color:var(--mus)}
+.c-red p,.c-blue p,.c-vio p{color:#F3ECFA}.c-red .tg,.c-blue .tg,.c-vio .tg{color:var(--lime)}.c-mus .tg{color:var(--pur)}.c-mus p{color:var(--ink)}
+.lav{background:var(--lav)}
+/* modules */
+.mods{display:grid;gap:18px;margin-top:2.2rem}
+details{background:#FFFEFB;border:3px solid var(--ink);border-radius:20px;overflow:hidden}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:18px;padding:18px 22px;font-weight:900;font-size:1.15rem}
+summary::-webkit-details-marker{display:none}
+summary .n{flex:none;font-family:'Shrikhand';font-weight:400;font-size:1.4rem;color:var(--paper);width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+summary .cnt{margin-left:auto;font-size:.85rem;font-weight:800;color:var(--soft);white-space:nowrap}
+summary:after{content:"+";font-size:1.6rem;font-weight:900;color:var(--vio);margin-left:8px}
+details[open] summary:after{content:"–"}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:0 22px 22px}
+.lessons figure{background:var(--lav);border-radius:14px;overflow:hidden}
+.lessons img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.lessons figcaption{font-size:.9rem;font-weight:800;padding:8px 12px}
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.photo{position:relative;max-width:380px;margin:0 auto}
+.photo .ring{aspect-ratio:1;border-radius:50%;background:var(--lime);border:6px solid var(--ink);overflow:hidden;box-shadow:10px 10px 0 var(--pur)}
+.photo .ring img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.photo .tag{position:absolute;bottom:4%;right:-4%;background:var(--pur);color:var(--lime);font-family:'Caveat';font-weight:700;font-size:1.6rem;padding:6px 18px;border-radius:999px;transform:rotate(-6deg)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+ul.check{list-style:none;display:grid;gap:10px;margin-top:1.2rem}
+ul.check li{padding-left:36px;position:relative;font-weight:700}
+ul.check li:before{content:"✓";position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--lime);border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:900}
+/* price */
+.price{background:var(--pur);color:var(--paper);position:relative;overflow:hidden}
+.price:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#4a3388 1.6px,transparent 1.8px);background-size:28px 28px;opacity:.6}
+.price .wrap{position:relative}
+.price .eb{color:#CDB8F5}.price h2{color:var(--lime)}
+.offer{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;margin-top:2rem}
+@media(max-width:860px){.offer{grid-template-columns:1fr}}
+.offer ul.check li{color:var(--paper)}
+.ticket{background:var(--lime);color:var(--ink);border:5px solid var(--ink);border-radius:30px;padding:34px;text-align:center;box-shadow:10px 10px 0 #1b0f3a}
+.ticket .v{font-family:'Shrikhand';font-size:clamp(3.6rem,8vw,5.4rem);line-height:1}
+.ticket .v small{font-family:'Nunito Variable';font-weight:900;font-size:1.4rem;vertical-align:top;margin-right:6px}
+.ticket .x{font-weight:900;font-size:1.25rem;margin:.3rem 0 1.2rem}
+.ticket .btn{background:var(--pur);color:var(--paper);border-color:var(--pur);box-shadow:5px 5px 0 #1b0f3a;width:100%;justify-content:center}
+/* faq */
+.faq{display:grid;gap:14px;margin-top:2rem}
+.faq details summary{font-size:1.05rem}
+.faq summary:after{margin-left:auto}
+.faq details p{padding:0 22px 20px;color:var(--soft)}
+/* cta + footer */
+.final{text-align:center}
+.final .cam{width:220px;margin:0 auto 10px}
+footer{background:var(--ink);color:#B9A8DD;padding:34px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--lime);text-decoration:none;font-weight:800}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa svg{width:34px;height:34px;fill:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#topo"><img src="assets/logo.png" alt="Deutsch sem Travar"><span>Prova sem Travar</span></a>
+  <ul><li><a href="#vantagens">Vantagens</a></li><li><a href="#conteudo">Conteúdo</a></li><li><a href="#fran">Sobre a Fran</a></li><li><a href="#preco">Investimento</a></li><li><a href="#faq">Dúvidas</a></li></ul>
+  <a class="btn js-wa" href="#">Quero minha vaga</a>
+</div></nav>
+
+<header class="hero" id="topo">
+  <div class="blob"></div>
+  <div class="wrap">
+    <div>
+      <p class="eb">Preparatório Goethe-Zertifikat A1 · Start Deutsch 1</p>
+      <h1 class="sh">Prova sem Travar</h1>
+      <p class="sub cv">Do zero até o certificado, com a Lehrerin Fran</p>
+      <p class="t">Um curso completo para você aprender a gramática do A1 e conhecer a prova do Goethe por dentro: Hören, Lesen, Schreiben e Sprechen, com modelos prontos, macetes e simulado.</p>
+      <div class="cta"><a class="btn js-wa" href="#">Quero minha vaga 👉</a><a class="btn ghost" href="#conteudo">Ver o conteúdo</a></div>
+      <div class="chips"><span>23 aulas</span><span>4 módulos</span><span>Bônus exclusivos</span><span>3 meses de acesso</span></div>
+    </div>
+    <div style="position:relative">
+      <div class="badge"><b>A1</b><small>GOETHE</small></div>
+      <img class="cam" src="assets/camaleao.webp" alt="Mascote da Metodologia Camaleão">
+    </div>
+  </div>
+</header>
+
+<section id="para-quem">
+  <div class="wrap">
+    <p class="eb reveal">Para quem é</p>
+    <h2 class="sh reveal">Esse curso é <span class="hl">pra você</span> se…</h2>
+    <div class="grid g4" style="margin-top:2rem">
+      <div class="card reveal"><div class="ic">🌱</div><h3>Está começando do zero</h3><p class="tg">nunca estudou alemão</p><p>Tudo é explicado em português, passo a passo.</p></div>
+      <div class="card reveal"><div class="ic">✈️</div><h3>Precisa do certificado</h3><p class="tg">visto, au pair, família</p><p>O A1 é o primeiro passo para muitos vistos para a Alemanha.</p></div>
+      <div class="card reveal"><div class="ic">😰</div><h3>Trava na hora de falar</h3><p class="tg">ou de escrever</p><p>Você recebe frases prontas e treina até sair sem pensar.</p></div>
+      <div class="card reveal"><div class="ic">⏰</div><h3>Tem pouco tempo</h3><p class="tg">e quer foco</p><p>Só o que cai na prova, organizado em uma trilha clara.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="vantagens" class="lav">
+  <div class="wrap">
+    <p class="eb reveal">Vantagens</p>
+    <h2 class="sh reveal">O que você <span class="hl">recebe</span></h2>
+    <div class="grid g3" style="margin-top:2rem">
+      <div class="card c-vio reveal"><div class="ic">🎬</div><h3>23 aulas gravadas</h3><p class="tg">no seu ritmo</p><p>Assista quando e onde quiser, quantas vezes precisar.</p></div>
+      <div class="card c-blue reveal"><div class="ic">🎧</div><h3>As 4 partes da prova</h3><p class="tg">Hören · Lesen · Schreiben · Sprechen</p><p>Cada parte explicada por dentro, com exemplos no formato real.</p></div>
+      <div class="card c-red reveal"><div class="ic">✉️</div><h3>Modelos de e-mail</h3><p class="tg">formal e informal</p><p>Moldes prontos para decorar e adaptar no Schreiben.</p></div>
+      <div class="card c-mus reveal"><div class="ic">🦎</div><h3>Macetes e simulado</h3><p class="tg">reta final</p><p>As pegadinhas de cada parte e um simulado completo com correção.</p></div>
+      <div class="card reveal"><div class="ic">🎙️</div><h3>Correção com a Fran</h3><p class="tg">áudios e textos</p><p>Mande suas missões e receba o meu retorno.</p></div>
+      <div class="card reveal"><div class="ic">🧠</div><h3>Metodologia Camaleão</h3><p class="tg">aprender se adaptando</p><p>Um método criado por mim para você aprender alemão sem travar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="conteudo">
+  <div class="wrap">
+    <p class="eb reveal">Conteúdo</p>
+    <h2 class="sh reveal">A trilha do <span class="hl">curso</span></h2>
+    <p class="lead reveal">Três módulos de gramática e um módulo preparatório só para a prova. Clique para ver as aulas.</p>
+    <div class="mods" id="mods"></div>
+  </div>
+</section>
+
+<section id="bonus" class="lav">
+  <div class="wrap">
+    <p class="eb reveal">Bônus</p>
+    <h2 class="sh reveal">E ainda <span class="hl">ganha</span></h2>
+    <div class="grid g4" style="margin-top:2rem">
+      <div class="card c-mus reveal"><div class="ic">🎁</div><h3>Kit Prova sem Travar</h3><p class="tg">material de apoio</p><p>Tudo o que você precisa para revisar antes da prova.</p></div>
+      <div class="card c-red reveal"><div class="ic">📒</div><h3>Caderno de Vocabulário</h3><p class="tg">com exercícios</p><p>As palavras da lista oficial do A1, organizadas por tema.</p></div>
+      <div class="card c-blue reveal"><div class="ic">📘</div><h3>Livro de Gramática</h3><p class="tg">no formato da prova</p><p>18 temas com exercícios e gabarito.</p></div>
+      <div class="card c-vio reveal"><div class="ic">🗓️</div><h3>Diário A1 em 1 mês</h3><p class="tg">para se organizar</p><p>28 dias de estudo com checklist e espaço para anotar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="fran">
+  <div class="wrap about">
+    <div class="photo reveal"><div class="ring"><img src="assets/fran.webp" alt="Foto da Lehrerin Fran"></div><span class="tag">Lehrerin Fran</span></div>
+    <div class="reveal">
+      <p class="eb">Sobre a professora</p>
+      <h2 class="sh">Oi, eu sou a <span class="hl">Fran!</span></h2>
+      <p class="lead">Sou professora de alemão e criei o Deutsch sem Travar para que o alemão deixe de dar medo. Ensino de iniciantes a alunos avançados e preparo alunos para provas, entrevistas e para a vida na Alemanha.</p>
+      <ul class="check"><li>Professora de alemão do A1 ao B2</li><li>Criadora da Metodologia Camaleão</li><li>Alemão para a vida real e para a prova</li></ul>
+      <p class="cv" style="font-size:2rem;color:var(--vio);margin-top:1.2rem">„Alemão não é difícil, é novidade.“</p>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="preco">
+  <div class="wrap">
+    <p class="eb reveal">Investimento</p>
+    <h2 class="sh reveal">Tudo isso por</h2>
+    <div class="offer">
+      <ul class="check reveal" style="font-size:1.1rem">
+        <li>23 aulas gravadas em 4 módulos</li><li>Hören, Lesen, Schreiben e Sprechen por dentro</li><li>Modelos de e-mail, macetes e simulado</li>
+        <li>Kit Prova sem Travar, Caderno de Vocabulário, Livro de Gramática e Diário A1</li><li>3 meses de acesso à plataforma</li><li>Correção das suas missões com a Fran</li>
+      </ul>
+      <div class="ticket reveal">
+        <p class="eb" style="color:var(--pur)">Curso completo + bônus</p>
+        <p class="v"><small>R$</small>400</p>
+        <p class="x">ou 3x de R$ 133,33</p>
+        <a class="btn js-wa" href="#">Garantir minha vaga</a>
+        <p style="margin-top:12px;font-size:.9rem;font-weight:700">Fale comigo no WhatsApp para se inscrever</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="lav">
+  <div class="wrap">
+    <p class="eb reveal">Dúvidas</p>
+    <h2 class="sh reveal">Perguntas <span class="hl">frequentes</span></h2>
+    <div class="faq">
+      <details class="reveal"><summary>Preciso saber alemão para começar?</summary><p>Não. O curso começa do zero, com alfabeto, pronúncia e as primeiras frases, tudo explicado em português.</p></details>
+      <details class="reveal"><summary>As aulas são ao vivo?</summary><p>As aulas são gravadas, então você estuda no seu ritmo. As suas missões (áudios e textos) são corrigidas pela Fran.</p></details>
+      <details class="reveal"><summary>Por quanto tempo tenho acesso?</summary><p>Você tem 3 meses de acesso à plataforma, com todas as aulas e materiais.</p></details>
+      <details class="reveal"><summary>O curso inclui a inscrição na prova?</summary><p>Não. A inscrição é feita direto no Goethe-Institut ou num centro aplicador. O curso prepara você para fazer a prova com segurança.</p></details>
+      <details class="reveal"><summary>Como faço para me inscrever?</summary><p>Clique em “Quero minha vaga” e fale comigo no WhatsApp. Eu te passo as formas de pagamento e o acesso.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <img class="cam" src="assets/camaleao.webp" alt="">
+    <h2 class="sh">Vem fazer <span class="hl">parte!</span></h2>
+    <p class="lead" style="margin:0 auto 1.8rem">Eu vou te preparar para chegar na prova sem travar.</p>
+    <a class="btn js-wa" href="#">Quero minha vaga 👉</a>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <p>© <span id="ano"></span> Deutsch sem Travar · Lehrerin Francielle Gonçalves</p>
+  <p><a href="https://instagram.com/deutschmitfran" target="_blank" rel="noopener">@deutschmitfran</a> · <a href="https://instagram.com/mundart_idiomas" target="_blank" rel="noopener">@mundart_idiomas</a> · <a class="js-wa" href="#">(11) 98074-0722</a></p>
+</div></footer>
+
+<a class="wa js-wa" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+// ===== Edite aqui =====
+const WHATSAPP = "5511980740722";
+const MENSAGEM = "Oi, Fran! Quero saber mais sobre o curso Prova sem Travar (Goethe A1).";
+const MODULOS = [
+  {n:"1", cor:"#5B3AA8", titulo:"Módulo 1 · Primeiros passos", aulas:[
+    ["M1_Aula01_Alfabeto_e_pronuncia","Alfabeto e pronúncia"],["M1_Aula02_Numeros_datas_e_precos","Números, datas e preços"],
+    ["M1_Aula03_Pronomes_sein_e_haben","Pronomes, sein e haben"],["M1_Aula04_Verbos_no_presente","Verbos no presente"],
+    ["M1_Aula05_Ordem_da_frase_e_perguntas","Ordem da frase e perguntas"],["M1_Aula06_Artigos_e_plural","Artigos e plural"]]},
+  {n:"2", cor:"#24607A", titulo:"Módulo 2 · Construindo frases", aulas:[
+    ["M2_Aula01_Akkusativ","Akkusativ"],["M2_Aula02_nicht_ou_kein","nicht ou kein"],["M2_Aula03_Possessivos","Possessivos"],
+    ["M2_Aula04_Verbos_modais","Verbos modais"],["M2_Aula05_Verbos_separaveis","Verbos separáveis"],["M2_Aula06_Imperativo_e_pedidos","Imperativo e pedidos"]]},
+  {n:"3", cor:"#C98F17", titulo:"Módulo 3 · Tempo, lugar e passado", aulas:[
+    ["M3_Aula01_Horas_dias_e_meses","Horas, dias e meses"],["M3_Aula02_Preposicoes_de_lugar","Preposições de lugar"],
+    ["M3_Aula03_Conectores","Conectores"],["M3_Aula04_Perfekt","Perfekt"]]},
+  {n:"4", cor:"#A8344A", titulo:"Módulo 4 · Preparatório da prova", aulas:[
+    ["M4_Aula01_Conhecendo_a_prova","Conhecendo a prova"],["M4_Aula02_Horen","Hören"],["M4_Aula03_Lesen","Lesen"],
+    ["M4_Aula04_Schreiben_Teil1_Formular","Schreiben Teil 1 · Formulário"],["M4_Aula05_Schreiben_Teil2_Email","Schreiben Teil 2 · E-mail"],
+    ["M4_Aula06_Sprechen","Sprechen"],["M4_Aula07_Reta_final","Reta final: macetes e simulado"]]},
+];
+// =====================
+const link = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MENSAGEM);
+document.querySelectorAll(".js-wa").forEach(a => { a.href = link; a.target = "_blank"; a.rel = "noopener"; });
+document.getElementById("ano").textContent = new Date().getFullYear();
+document.getElementById("mods").innerHTML = MODULOS.map((m, i) => `
+  <details class="reveal" ${i === 0 ? "open" : ""}>
+    <summary><span class="n" style="background:${m.cor}">${m.n}</span>${m.titulo}<span class="cnt">${m.aulas.length} aulas</span></summary>
+    <div class="lessons">${m.aulas.map(([f, t]) => `<figure><img src="assets/capas/${f}.jpg" alt="${t}"><figcaption>${t}</figcaption></figure>`).join("")}</div>
+  </details>`).join("");
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
